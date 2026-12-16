@@ -37,7 +37,6 @@ OUTPUT: 10
 
 
 
-
 If statements: these can contain up to ONE form of logic gate at a time. If the statement is true then it will
 EX:
 if.
